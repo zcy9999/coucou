@@ -562,10 +562,10 @@ export function setQuiet(config: BrainConfig, id: string, channel: string, quiet
 
 // ── Its tools: what Coucou knows of the services it was given ─────────────────
 
-export const MOCHI_SERVICES = ["github", "stripe", "vercel", "resend", "calcom", "n8n", "notion", "crypto", "mail", "instagram"];
+export const MOCHI_SERVICES = ["github", "stripe", "vercel", "resend", "calcom", "n8n", "notion", "crypto", "mail", "instagram", "x", "youtube"];
 const SERVICE_NAMES: Record<string, string> = {
   github: "GitHub", stripe: "Stripe", vercel: "Vercel", resend: "Resend", calcom: "Cal.com",
-  n8n: "n8n", notion: "Notion", crypto: "Crypto", mail: "Mail", instagram: "Instagram",
+  n8n: "n8n", notion: "Notion", crypto: "Crypto", mail: "Mail", instagram: "Instagram", x: "X", youtube: "YouTube",
 };
 
 /** The file Coucou writes (MochiServiceFeed): a summary per service a Mochi was given, no key. */
@@ -1398,7 +1398,7 @@ export function presetTeam(presetId: string, fr: boolean): string {
     "night-shift": ["Code", "Code"], "ci-fixer": ["Code", "Code"], "issue-triage": ["Code", "Code"],
     "pr-reviewer": ["Qualité", "Quality"], "deps-security": ["Qualité", "Quality"], "pr-triage": ["Qualité", "Quality"],
     "release-prep": ["Release", "Release"], "ship-log": ["Release", "Release"],
-    "prod-watch": ["Veille", "Watch"], "memory-gardener": ["Mémoire", "Memory"], "insta-watch": ["Veille", "Watch"],
+    "prod-watch": ["Veille", "Watch"], "memory-gardener": ["Mémoire", "Memory"], "insta-watch": ["Veille", "Watch"], "x-watch": ["Veille", "Watch"], "youtube-watch": ["Veille", "Watch"],
   };
   const t = team[presetId];
   return t ? (fr ? t[0] : t[1]) : "";

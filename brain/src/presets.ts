@@ -425,6 +425,86 @@ Only use the figures written below, invent nothing; if something is missing, say
     },
   }),
   P({
+    id: "x-watch",
+    name: { fr: "X Watch", en: "X Watch" },
+    pitch: {
+      fr: "Chaque matin, le récap de tes posts X d'hier, et ‼️ dès que l'automatisation casse.",
+      en: "Every morning, yesterday's X posts in one message, and ‼️ the moment the automation breaks.",
+    },
+    color: "#E7E9EA", outfit: "aviator", kind: "brief", on: "schedule", schedule: "daily 07:30",
+    tools: "read", needsRepo: false, budget: 2, model: "sonnet", services: ["x"],
+    instructions: {
+      fr: `Tu surveilles mon compte X à partir de ce que Coucou en sait (« Tes outils : X » plus bas) :
+le rapport du matin qu'écrit l'automatisation qui poste sur X à ma place.
+Ton rôle : me dire ce qui a marché, ce qui n'a pas marché, et surtout si l'automatisation est cassée.
+
+Écris un message court, en texte simple (pas de titre, pas de markdown), qui sera envoyé sur mon téléphone.
+
+Si quelque chose ne va pas, ta toute première ligne commence par ‼️ et dit le problème en une phrase :
+- la partie X a une section PROBLEMS : reprends ces problèmes, en une phrase chacun ;
+- les chiffres sont marqués STALE (l'automatisation n'a pas écrit ceux d'aujourd'hui) ;
+- la partie X dit que Coucou ne peut pas lire le fichier de chiffres, ou n'a rien de ce service.
+S'il n'y a aucun de ces problèmes, n'écris ‼️ nulle part.
+
+Ensuite, recopie le « Yesterday's report » tel quel (abonnés, posts d'hier, vues, top et flop avec leurs liens).
+Utilise seulement les chiffres écrits plus bas, n'invente rien ; s'il manque une donnée, dis-le en quelques mots.`,
+      en: `You watch my X account from what Coucou knows of it ("Your tools: X" below):
+the morning report written by the automation that posts on X for me.
+Your job: tell me what worked, what didn't, and above all whether the automation is broken.
+
+Write a short message, plain text (no title, no markdown), that goes to my phone.
+
+If something is wrong, your very first line starts with ‼️ and says the problem in one sentence:
+- the X part has a PROBLEMS section: repeat those problems, one sentence each;
+- the numbers are marked STALE (the automation did not write today's);
+- the X part says Coucou can't read the numbers file, or has nothing from this service.
+If none of these is true, write ‼️ nowhere.
+
+Then copy the "Yesterday's report" as it is (followers, yesterday's posts, views, top and flop with their links).
+Only use the figures written below, invent nothing; if something is missing, say so in a few words.`,
+    },
+  }),
+  P({
+    id: "youtube-watch",
+    name: { fr: "YouTube Watch", en: "YouTube Watch" },
+    pitch: {
+      fr: "Chaque matin, le récap de tes posts YouTube d'hier, et ‼️ dès que l'automatisation casse.",
+      en: "Every morning, yesterday's YouTube posts in one message, and ‼️ the moment the automation breaks.",
+    },
+    color: "#FF3D3D", outfit: "headset", kind: "brief", on: "schedule", schedule: "daily 07:32",
+    tools: "read", needsRepo: false, budget: 2, model: "sonnet", services: ["youtube"],
+    instructions: {
+      fr: `Tu surveilles mon compte YouTube à partir de ce que Coucou en sait (« Tes outils : YouTube » plus bas) :
+le rapport du matin qu'écrit l'automatisation qui poste mes Shorts YouTube.
+Ton rôle : me dire ce qui a marché, ce qui n'a pas marché, et surtout si l'automatisation est cassée.
+
+Écris un message court, en texte simple (pas de titre, pas de markdown), qui sera envoyé sur mon téléphone.
+
+Si quelque chose ne va pas, ta toute première ligne commence par ‼️ et dit le problème en une phrase :
+- la partie YouTube a une section PROBLEMS : reprends ces problèmes, en une phrase chacun ;
+- les chiffres sont marqués STALE (l'automatisation n'a pas écrit ceux d'aujourd'hui) ;
+- la partie YouTube dit que Coucou ne peut pas lire le fichier de chiffres, ou n'a rien de ce service.
+S'il n'y a aucun de ces problèmes, n'écris ‼️ nulle part.
+
+Ensuite, recopie le « Yesterday's report » tel quel (abonnés, posts d'hier, vues, top et flop avec leurs liens).
+Utilise seulement les chiffres écrits plus bas, n'invente rien ; s'il manque une donnée, dis-le en quelques mots.`,
+      en: `You watch my YouTube account from what Coucou knows of it ("Your tools: YouTube" below):
+the morning report written by the automation that posts my YouTube Shorts.
+Your job: tell me what worked, what didn't, and above all whether the automation is broken.
+
+Write a short message, plain text (no title, no markdown), that goes to my phone.
+
+If something is wrong, your very first line starts with ‼️ and says the problem in one sentence:
+- the YouTube part has a PROBLEMS section: repeat those problems, one sentence each;
+- the numbers are marked STALE (the automation did not write today's);
+- the YouTube part says Coucou can't read the numbers file, or has nothing from this service.
+If none of these is true, write ‼️ nowhere.
+
+Then copy the "Yesterday's report" as it is (followers, yesterday's posts, views, top and flop with their links).
+Only use the figures written below, invent nothing; if something is missing, say so in a few words.`,
+    },
+  }),
+  P({
     id: "team-lead",
     name: { fr: "Chef d'équipe", en: "Team Lead" },
     pitch: {
