@@ -88,7 +88,9 @@ Everything on your Mac is free and open source, for good: the notch, your agents
 3. Install the Coucou Cloud app on the repositories your Mochis may work on.
 4. Subscribe on Stripe, in your browser (Coucou never sees your card), and move a Mochi to the Cloud with its switch.
 
-What a Mochi made still waits for your click: a review, a reply, or a draft PR on a branch of its own, never on your main branch. Cancel in one click. Solo, Pro and Max, with the AI included and no key to set up, are coming.
+What a Mochi made still waits for your click: a review, a reply, or a draft PR on a branch of its own, never on your main branch. Solo, Pro and Max, with the AI included and no key to set up, are coming.
+
+The subscription renews each month until you cancel, in one click from **Plans → Manage**. You have 14 days to change your mind, refunded in full. Sold by Louis Raillé EI: [terms of sale](https://louisraille.fr/coucou-cloud/terms) · [what the Cloud keeps](https://louis-cfm.github.io/coucou/privacy.html) · [cancel your contract](https://louisraille.fr/coucou-cloud/cancel) · [withdraw from the contract here](https://louisraille.fr/coucou-cloud/withdraw)
 
 In Coucou (0.10 or later), click **Plans** next to Coucou's name in its window, or use the **Open the plans in Coucou** button on [the website](https://louis-cfm.github.io/coucou/#plans). If Coucou is free for you and saves you time, you can also [buy Mochi a coffee](https://buy.stripe.com/dRm6oGbfa7Kqcqs0hxes003) ☕
 
@@ -169,7 +171,7 @@ The Mac app does the work; the iPhone app keeps you in the loop when you step aw
 - 🧩 **Home-screen widgets** — nine of them, from a tiny Mochi to a big card with plan usage and quick buttons. Orange when something waits for you, blue while it works, green when it's done. Read-only: a request is always decided in the app.
 - 🔒 **Local and private** — the phone talks straight to your computer on your Wi-Fi, paired with a QR code and a pinned certificate. The phone link is **off by default**, and nothing listens until you turn it on.
 
-**Status:** tested on a real phone (Android 13) with the Windows app. The phone link is in **Coucou 0.4.0 for Windows and Linux**; starting a Claude Code session from the phone needs **Coucou 0.6.0 for Windows or Linux**. Download the signed APK from the [latest Android release](https://github.com/Louis-CFM/coucou/releases/tag/android-v0.6.0). Android needs Coucou on **Windows or Linux**, or Coucou 0.6.0 or later on the **Mac** (GitHub build), Android 11 or later, and both on the same Wi-Fi. Full guide: [`android/README.md`](android/README.md).
+**Status:** tested on a real phone (Android 13) with the Windows app. The phone link is in **Coucou 0.4.0 for Windows and Linux**; starting a Claude Code session from the phone needs **Coucou 0.6.0 for Windows or Linux**. Download the signed APK from the [latest Android release](https://github.com/Louis-CFM/coucou/releases/tag/android-v0.7.2). Android needs Coucou on **Windows or Linux**, or Coucou 0.6.0 or later on the **Mac** (GitHub build), Android 11 or later, and both on the same Wi-Fi. Full guide: [`android/README.md`](android/README.md).
 
 <table>
 <tr>
@@ -289,8 +291,8 @@ Everything else, troubleshooting included, is in [docs/IPHONE.md](docs/IPHONE.md
 
 ### Android
 
-1. **Download** `Coucou-Android-0.6.0.apk` from the [release page](https://github.com/Louis-CFM/coucou/releases/tag/android-v0.6.0) on your phone (Android 11 or later) and open it. Android asks once to allow installs from your browser or file manager. You can also [build it from source](#build-from-source).
-2. **On your computer**, install Coucou **0.4.0 or later** for [Windows](#windows) or [Linux](#linux): **Settings → Android phone**, turn on **Phone link**. If Windows asks about the firewall, allow Coucou on private networks.
+1. **Download** `Coucou-Android-0.7.2.apk` from the [release page](https://github.com/Louis-CFM/coucou/releases/tag/android-v0.7.2) on your phone (Android 11 or later) and open it. Android asks once to allow installs from your browser or file manager. You can also [build it from source](#build-from-source).
+2. **On your computer**, install Coucou **0.4.0 or later** for [Windows](#windows) or [Linux](#linux), or **0.6.0 or later** for the [Mac](#download-for-macos) (GitHub build): **Settings → Android phone**, turn on **Phone link**. If Windows asks about the firewall, allow Coucou on private networks.
 3. **Show pairing code** and scan it with the app. The phone and the computer must be on the same Wi-Fi.
 
 Everything else, troubleshooting included, is in [`android/README.md`](android/README.md).
@@ -332,7 +334,7 @@ rest of the differences.
 
 ### Linux
 
-**Coucou for Linux 0.6.0** is out (x86_64): [AppImage](https://github.com/Louis-CFM/coucou/releases/download/linux-v0.6.0/Coucou-Linux-0.6.0-x86_64.AppImage) · [.deb](https://github.com/Louis-CFM/coucou/releases/download/linux-v0.6.0/Coucou-Linux-0.6.0-amd64.deb) · [.rpm](https://github.com/Louis-CFM/coucou/releases/download/linux-v0.6.0/Coucou-Linux-0.6.0-x86_64.rpm) · [all files and checksums](https://github.com/Louis-CFM/coucou/releases/tag/linux-v0.6.0). The newest AppImage is always at [`linux-latest`](https://github.com/Louis-CFM/coucou/releases/download/linux-latest/Coucou-Linux-x86_64.AppImage).
+**Coucou for Linux 0.8.4** is out (x86_64): [AppImage](https://github.com/Louis-CFM/coucou/releases/download/linux-v0.8.4/Coucou-Linux-0.8.4-x86_64.AppImage) · [.deb](https://github.com/Louis-CFM/coucou/releases/download/linux-v0.8.4/Coucou-Linux-0.8.4-amd64.deb) · [.rpm](https://github.com/Louis-CFM/coucou/releases/download/linux-v0.8.4/Coucou-Linux-0.8.4-x86_64.rpm) · [all files and checksums](https://github.com/Louis-CFM/coucou/releases/tag/linux-v0.8.4). The newest AppImage is always at [`linux-latest`](https://github.com/Louis-CFM/coucou/releases/download/linux-latest/Coucou-Linux-x86_64.AppImage).
 
 - **AppImage** (any distribution): `chmod +x Coucou-Linux-*.AppImage`, then run it.
 - **Debian / Ubuntu**: `sudo apt install ./Coucou-Linux-*.deb`
@@ -628,6 +630,6 @@ Inspired by the notch-companion concepts shared by design studios — this proje
 
 **If Mochi made you smile, a ⭐ helps a lot.**
 
-[Website](https://louis-cfm.github.io/coucou/) · [Botan](https://louisraille.fr/botan) · [Privacy](https://louis-cfm.github.io/coucou/privacy.html) · [Terms](https://louis-cfm.github.io/coucou/terms.html) · [Support](https://louis-cfm.github.io/coucou/support.html)
+[Website](https://louis-cfm.github.io/coucou/) · [Botan](https://louisraille.fr/botan) · [Privacy](https://louis-cfm.github.io/coucou/privacy.html) · [Terms](https://louis-cfm.github.io/coucou/terms.html) · [Coucou Cloud terms of sale](https://louisraille.fr/coucou-cloud/terms) · [Legal notice](https://louis-cfm.github.io/coucou/legal.html) · [Support](https://louis-cfm.github.io/coucou/support.html)
 
 </div>
